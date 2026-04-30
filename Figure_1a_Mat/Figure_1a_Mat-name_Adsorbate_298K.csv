@@ -1,0 +1,16 @@
+_exptl_digitizer,Digitizer name,
+digitization date,02/07/2024,
+digitization software,WebPlotDigitizer_v4.6.0,
+_citation_source,"Source, journal, year, etc.",
+_citation_doi,doixyz,
+source_Fig_no,6b,
+conversion of loading, y-axis converted from mol/kg to mmol/g; x-axis converted from kPa to bar,
+_exptl_p0,,
+,,
+Adsorption,,
+pressure [bar],loading [mmol/g],
+0.01,0.02
+0.02,0.02
+0.04,0.04
+0.09,0.09
+0.20,0.20

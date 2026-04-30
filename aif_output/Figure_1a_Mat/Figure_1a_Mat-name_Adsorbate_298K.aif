@@ -1,0 +1,27 @@
+data_Figure_1a_Mat-name_Adsorbate_298K
+###################################################
+# Digitized isotherm data converted to AIF format
+# Digitizatized on 02/07/2024 using WebPlotDigitizer_v4.6.0
+# Datapoints where manually picked from Figure 6b in doixyz
+# Conversion was done: y-axis converted from mol/kg to mmol/g; x-axis converted from kPa to bar
+###################################################
+_exptl_digitizer 'Digitizer name'
+_citation_doi 'doixyz'
+_citation_source 'Source, journal, year, etc.'
+_exptl_adsorptive Adsorbate
+_exptl_temperature 298
+_sample_id 'Figure_1a_Mat-name_Adsorbate_298K'
+_sample_material_id 'Mat-name'
+_units_temperature K
+_units_pressure bar
+_units_mass g
+_units_loading mmol/g
+
+loop_
+_adsorp_pressure
+_adsorp_amount
+0.01 0.02
+0.02 0.02
+0.04 0.04
+0.09 0.09
+0.2 0.2
